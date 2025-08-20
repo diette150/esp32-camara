@@ -21,7 +21,7 @@
         async function actualizar(){
             try {
                 const res = await
-                fetch("https://tu-servidor.onrender.com/data");
+                fetch("https://esp32-camara.onrender.com/data");
                 const json = await res.json();
                 document.getElementById("temp").innerText = json.temp;
                 document.getElementById("hum").innerText = json.hum;
